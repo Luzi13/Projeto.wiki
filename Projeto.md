@@ -17,11 +17,11 @@
 
 |Nome|Função|
 |----|------|
-|Nailine Alves|Gerente de Projeto|Frontend|
-|Marielle Katheen|Gerência de banco de dados|Backend|
+|Nailine Alves|Frontend|
+|Marielle Katheen|Backend|
 |Luziele Maria|Frontend|
-|Lanna Jéssica|Analista de Documentação|Analista|
-|Antonia Micaely|Programação com CSS|Frontend|
+|Lanna Jéssica||Analista|
+|Antonia Micaely|Frontend|
 
 
 
