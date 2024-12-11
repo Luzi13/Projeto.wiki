@@ -44,7 +44,7 @@ O sistema assume que todos os produtos terão um cadastro completo com informaç
 ### * Processamento de pagamentos:
 O sistema presume que os métodos de pagamento (cartões, dinheiro,    transferências bancárias) serão integrados ao sistema de checkout, e que transações financeiras serão registradas de forma segura e eficiente.
 
-* ### Desempenho do sistema:
+### *  Desempenho do sistema:
 O sistema presume que o software e o hardware serão capazes de lidar com o volume esperado de transações e usuários simultâneos sem comprometer a performance.
 
 
