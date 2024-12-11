@@ -35,26 +35,25 @@ Gerenciamento de estoque: armazenar informações detalhadas sobre cada item no 
 Gerenciamento de vendas: cadastrar, modificar e excluir compras do sistema.
 
 # 2. Premissas
-### * Produtos disponíveis no estoque:
+* ### Produtos disponíveis no estoque:
 O sistema assume que o estoque de produtos será constantemente atualizado e que o supermercado tem uma base de dados confiável sobre a disponibilidade de produtos.
-
-### * Cadastro de produtos:
+* ### Cadastro de produtos:
 O sistema assume que todos os produtos terão um cadastro completo com informações como nome, preço, código de barras, categoria, validade (para perecíveis), e outras características importantes.
 
-### * Processamento de pagamentos:
+* ### Processamento de pagamentos:
 O sistema presume que os métodos de pagamento (cartões, dinheiro,    transferências bancárias) serão integrados ao sistema de checkout, e que transações financeiras serão registradas de forma segura e eficiente.
 
-### *  Desempenho do sistema:
+* ### Desempenho do sistema:
 O sistema presume que o software e o hardware serão capazes de lidar com o volume esperado de transações e usuários simultâneos sem comprometer a performance.
 
 # 3. Restrições
-### * Gestão de Estoque:
+* ### Gestão de Estoque:
 Quantidade mínima e máxima de produtos: Definir limites de estoque para garantir que não haja falta ou excesso de produtos.
 
-### * Limitações de Infraestrutura de Rede
+* ### Limitações de Infraestrutura de Rede
 O sistema depende de uma rede estável para comunicação entre os diversos módulos (PDV, estoque, financeiro, etc.).
 
-### * Capacidade de Processamento
+* ### Capacidade de Processamento
 O sistema deve ser capaz de lidar com uma quantidade limitada de transações por segundo (TPS), especialmente durante picos de movimento, como em promoções ou períodos de alto fluxo (ex: Black Friday, Natal).
 
 * ### Segurança e Privacidade
