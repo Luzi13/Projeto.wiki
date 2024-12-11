@@ -71,6 +71,21 @@ Pré-condições:
 * O operador deve estar autenticado no sistema.
 * O banco de dados de produtos deve estar previamente populado
 
+Entrada: Fluxo Principal:
+
+1. O operador acessa o módulo de Gestão de Estoque.
+2. Seleciona a opção para registrar produtos recebidos.
+3. Insere as informações do produto: nome, código, quantidade recebida, data de entrada.
+4. Confirma o registro.
+5. O sistema atualiza o banco de dados com as informações fornecidas.
+6. Um relatório atualizado é gerado com os níveis de estoque, destacando produtos em excesso ou em falta.
+
+Pós-condições:
+
+* O estoque é atualizado no banco de dados.
+* Relatórios estão disponíveis para análise.
+
+
 
 
 
