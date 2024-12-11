@@ -47,6 +47,12 @@ O sistema presume que os métodos de pagamento (cartões, dinheiro,    transfer�
 ### *  Desempenho do sistema:
 O sistema presume que o software e o hardware serão capazes de lidar com o volume esperado de transações e usuários simultâneos sem comprometer a performance.
 
+# Restrições
+### * Gestão de Estoque:
+Quantidade mínima e máxima de produtos: Definir limites de estoque para garantir que não haja falta ou excesso de produtos.
+
+
+
 
 
 
