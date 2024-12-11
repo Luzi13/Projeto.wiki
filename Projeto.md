@@ -20,7 +20,7 @@
 |Nailine Alves|Frontend|
 |Marielle Katheen|Backend|
 |Luziele Maria|Frontend|
-|Lanna Jéssica||Analista|
+|Lanna Jéssica|Analista|
 |Antonia Micaely|Frontend|
 
 
