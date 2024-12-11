@@ -47,7 +47,7 @@ O sistema presume que os métodos de pagamento (cartões, dinheiro,    transfer�
 ### *  Desempenho do sistema:
 O sistema presume que o software e o hardware serão capazes de lidar com o volume esperado de transações e usuários simultâneos sem comprometer a performance.
 
-# Restrições
+# 3. Restrições
 ### * Gestão de Estoque:
 Quantidade mínima e máxima de produtos: Definir limites de estoque para garantir que não haja falta ou excesso de produtos.
 
@@ -60,7 +60,7 @@ O sistema deve ser capaz de lidar com uma quantidade limitada de transações po
 ### * Segurança e Privacidade
 Acesso controlado aos dados dos clientes: Restringir quem pode acessar informações sensíveis dos clientes (como CPF, histórico de compras, etc.) para garantir a privacidade dos dados e evitar vazamentos de informações.
 
-# 3. Requisitos Funcionais
+# 4. Requisitos Funcionais
 
 
 
