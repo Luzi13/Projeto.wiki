@@ -23,18 +23,18 @@
 |Lanna Jéssica|Analista|
 |Antonia Micaely|Frontend|
 
-1. Visão Geral do Produto
+# 1. Visão Geral do Produto
 Este documento contém a especificação de requisitos para o sistema WEB
 (Sistema de Gestão de Supermercado), sendo uma solução completa e integrada projetada para otimizar e gerenciar algumas funcionalidades de um supermercado, desde o controle de estoque até o controle de vendas. Este sistema visa melhorar a eficiência operacional, reduzir empecilhos, aumentar a satisfação do cliente e impulsionar as vendas.
 
 # 1.1  Situação atual
 O cliente utiliza arquivos físicos sem controle da gestão e problemas com a organização de produtos no estoque.
 
-1.2 Situação proposta
+# 1.2 Situação proposta
 Gerenciamento de estoque: armazenar informações detalhadas sobre cada item no estoque, incluindo descrição, preço, quantidade disponível e categoria do banco de dados.
 Gerenciamento de vendas: cadastrar, modificar e excluir compras do sistema.
 
-# Premissas
+# 2. Premissas
 * Produtos disponíveis no estoque:
 O sistema assume que o estoque de produtos será constantemente atualizado e que o supermercado tem uma base de dados confiável sobre a disponibilidade de produtos.
 
