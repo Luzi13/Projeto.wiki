@@ -64,6 +64,14 @@ Acesso controlado aos dados dos clientes: Restringir quem pode acessar informaç
 * ### RF. 1: Gestão de Estoque:
 Descrição:Monitoramento e atualização em tempo real das quantidades de produtos em estoque .Este caso de uso descreve como o sistema permite o monitoramento e a atualização em tempo real das quantidades de produtos em estoque, além de gerar relatórios para auxiliar na tomada de decisão.
 
+Ator Principal: Operador de Estoque
+Atores Secundários: Gerente, Sistema de Fornecedores
+Pré-condições:
+
+* O operador deve estar autenticado no sistema.
+* O banco de dados de produtos deve estar previamente populado
+
+
 
 
 
