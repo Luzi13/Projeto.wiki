@@ -37,8 +37,17 @@ Gerenciamento de vendas: cadastrar, modificar e excluir compras do sistema.
 # 2. Premissas
 ### * Produtos disponíveis no estoque:
 O sistema assume que o estoque de produtos será constantemente atualizado e que o supermercado tem uma base de dados confiável sobre a disponibilidade de produtos.
+
 ### * Cadastro de produtos:
 O sistema assume que todos os produtos terão um cadastro completo com informações como nome, preço, código de barras, categoria, validade (para perecíveis), e outras características importantes.
+
+### * Processamento de pagamentos:
+O sistema presume que os métodos de pagamento (cartões, dinheiro,    transferências bancárias) serão integrados ao sistema de checkout, e que transações financeiras serão registradas de forma segura e eficiente.
+
+* ### Desempenho do sistema:
+O sistema presume que o software e o hardware serão capazes de lidar com o volume esperado de transações e usuários simultâneos sem comprometer a performance.
+
+
 
 
 
