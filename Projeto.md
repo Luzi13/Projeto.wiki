@@ -23,6 +23,10 @@
 |Lanna Jéssica|Analista|
 |Antonia Micaely|Frontend|
 
+# Visão Geral do Produto
+## Este documento contém a especificação de requisitos para o sistema WEB
+(Sistema de Gestão de Supermercado), sendo uma solução completa e integrada projetada para otimizar e gerenciar algumas funcionalidades de um supermercado, desde o controle de estoque até o controle de vendas. Este sistema visa melhorar a eficiência operacional, reduzir empecilhos, aumentar a satisfação do cliente e impulsionar as vendas.
+
 
 
 
