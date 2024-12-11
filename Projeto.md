@@ -57,7 +57,7 @@ O sistema depende de uma rede estável para comunicação entre os diversos mód
 ### * Capacidade de Processamento
 O sistema deve ser capaz de lidar com uma quantidade limitada de transações por segundo (TPS), especialmente durante picos de movimento, como em promoções ou períodos de alto fluxo (ex: Black Friday, Natal).
 
-### * Segurança e Privacidade
+* ### Segurança e Privacidade
 Acesso controlado aos dados dos clientes: Restringir quem pode acessar informações sensíveis dos clientes (como CPF, histórico de compras, etc.) para garantir a privacidade dos dados e evitar vazamentos de informações.
 
 # 4. Requisitos Funcionais
