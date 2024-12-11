@@ -61,6 +61,8 @@ O sistema deve ser capaz de lidar com uma quantidade limitada de transações po
 Acesso controlado aos dados dos clientes: Restringir quem pode acessar informações sensíveis dos clientes (como CPF, histórico de compras, etc.) para garantir a privacidade dos dados e evitar vazamentos de informações.
 
 # 4. Requisitos Funcionais
+* ### RF. 1: Gestão de Estoque:
+Descrição:Monitoramento e atualização em tempo real das quantidades de produtos em estoque .Este caso de uso descreve como o sistema permite o monitoramento e a atualização em tempo real das quantidades de produtos em estoque, além de gerar relatórios para auxiliar na tomada de decisão.
 
 
 
