@@ -35,6 +35,8 @@ Gerenciamento de estoque: armazenar informações detalhadas sobre cada item no 
 Gerenciamento de vendas: cadastrar, modificar e excluir compras do sistema.
 
 # Premissas
+* Produtos disponíveis no estoque:
+O sistema assume que o estoque de produtos será constantemente atualizado e que o supermercado tem uma base de dados confiável sobre a disponibilidade de produtos.
 
 
 
