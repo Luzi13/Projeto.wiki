@@ -95,6 +95,16 @@ Pós-condições:
 * O estoque é atualizado no banco de dados.
 * Relatórios estão disponíveis para análise.
 
+* ### RF. 2:  Gestão de Clientes:
+Descrição: O objetivo é melhorar a satisfação do cliente, aumentar a retenção de clientes e, por fim, impulsionar o crescimento e a rentabilidade da empresa. Isso envolve a coleta, análise e uso de dados de clientes para fornecer um atendimento personalizado e eficaz.
+
+Ator Principal: Operador de Cadastro
+Atores Secundários: Gerente
+
+* O operador deve estar autenticado.
+* O cliente deve fornecer informações válidas.
+
+
 
 
 
