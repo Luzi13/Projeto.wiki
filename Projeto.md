@@ -117,6 +117,86 @@ Atores Secundários: Gerente
 
 * ### A1. Dados inválidos:
 
+1. O sistema verifica inconsistências nos dados inseridos.
+2. Exibe uma mensagem de erro e solicita correção.
+3. Após correção, o processo retorna ao passo 4 do fluxo principal
+
+Processo: Armazenamento de dados em um banco de dados centralizado e seguro.
+
+### Saída: Pós-condições:
+
+* O banco de dados de clientes é atualizado com sucesso.
+* Se precisar de mais casos de uso ou detalhes adicionais, posso complementar.
+
+* ### RF 3: Gestão de vendas
+
+Descrição:A Gestão de Vendas é o processo de monitorar e administrar todas as atividades relacionadas à venda de produtos no supermercado.
+
+Entrada: Dados de Produtos: Informações detalhadas sobre os produtos, como descrições, preços, códigos de barras e categorias.
+
+Processo: Armazenamento seguro de todas as transações de vendas no banco de dados.
+
+Saída: Dados sobre o desempenho de vendas que podem ser usados para otimizar operações e campanhas de marketing. 
+
+* ### RF. 4: Atendimento ao Cliente:
+Descrição: O objetivo é garantir que os clientes tenham uma experiência positiva e que suas necessidades sejam atendidas de maneira eficiente e eficaz.
+
+Entrada: Informações de Clientes: Detalhes de contato, histórico de compras e dados de programas de fidelidade.
+
+Processo:Coleta de perguntas e problemas apresentados pelos clientes através de vários canais de comunicação. 
+
+* ### RF.5:Gestão de Caixas
+
+Descrição: é o processo de controlar e administrar as operações dos pontos de venda (POS) no supermercado.O objetivo é assegurar que todas as transações sejam realizadas de maneira eficiente, segura e precisa, proporcionando uma boa experiência de compra aos clientes.
+
+Entrada: Pedidos dos Clientes: Informações sobre os pedidos realizados, incluindo detalhes dos produtos, quantidades e valores totais.
+
+Processo: O cliente seleciona os produtos e procede para o pagamento.
+
+Saída: Confirmação de Pedido: Envio de confirmação de pagamento e detalhes do pedido para o cliente, incluindo fatura digital.
+
+* ### RF. 6: Gestão de Pedidos:
+
+Descrição: O processamento e acompanhamento dos pedidos feitos pelos clientes através do site. O objetivo é garantir que os pedidos sejam tratados de maneira eficiente, precisa e rápida, proporcionando uma experiência de compra positiva para os clientes.
+
+Entrada: Inventário: Informações atualizadas sobre a disponibilidade dos produtos em estoque.
+
+Processo: O cliente navega no site, seleciona produtos e finaliza a compra.
+O sistema confirma a disponibilidade dos produtos e calcula o valor total do pedido.
+
+Saída: Confirmação de Pedido: Envio de confirmação de pedido para o cliente, detalhando os produtos adquiridos, valores e informações total.
+
+# 5. Requisitos Não Funcionais
+O sistema funcionará somente em sistemas operacionais Windows.
+
+* ### RNF. 1: Software
+O sistema será desenvolvido para operar exclusivamente em sistemas operacionais Windows.
+
+Justificativa: A escolha do Windows como plataforma de execução se deve à alta compatibilidade com os dispositivos de ponto de venda (PDVs) e leitores de código de barras já utilizados no mercado, além de ser amplamente suportado por sistemas de gestão já existentes.
+
+O banco utilizado será o PostgreSQL 8.2.4
+Foi escolhido apesar de ser gratuito é muito confiável.
+
+* ### RNF. 2: Linguagem de Programação
+O Sistema será feito PHP, que é linguagem de programação muito utilizada no desenvolvimento de WEB sites.
+
+Justificativa: A escolha do PHP se deve à sua ampla utilização em aplicações web e facilidade de integração com sistemas de banco de dados, como o PostgreSQL. Além disso, a grande comunidade de desenvolvedores e recursos online torna o PHP uma linguagem eficiente e de baixo custo para o desenvolvimento do sistema.
+
+* ### RNF. 3: Hardware
+
+A máquina servidora do banco de dados será a utilizada no Laboratório de Inteligência Artificial e Automação.
+
+Justificativa: O servidor dedicado foi escolhido para garantir alto desempenho e confiabilidade, com capacidade para suportar o processamento de grandes volumes de transações diárias e garantir a disponibilidade contínua do sistema, sem interrupções.
+
+6. # Caso de Uso 
+
+
+
+
+
+
+
+
 
 
 
