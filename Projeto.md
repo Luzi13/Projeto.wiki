@@ -104,6 +104,22 @@ Atores Secundários: Gerente
 * O operador deve estar autenticado.
 * O cliente deve fornecer informações válidas.
 
+### Entrada:Fluxo Principal:
+
+1. O operador acessa o módulo de Gestão de Clientes.
+2. Seleciona a ação desejada: cadastrar, modificar ou excluir clientes.
+3. Insere as informações necessárias (nome, endereço, e-mail, telefone, etc.).
+4. Confirma a operação.
+5. O sistema valida e armazena os dados.
+6. Uma mensagem de sucesso é exibida.
+
+### Fluxo Alternativo:
+
+* ### A1. Dados inválidos:
+
+
+
+
 
 
 
