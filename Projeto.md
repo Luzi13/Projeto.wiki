@@ -123,7 +123,7 @@ Fluxo Alternativo:
 
 Processo: Armazenamento de dados em um banco de dados centralizado e seguro.
 
-### Saída: Pós-condições:
+Saída: Pós-condições:
 
 * O banco de dados de clientes é atualizado com sucesso.
 * Se precisar de mais casos de uso ou detalhes adicionais, posso complementar.
