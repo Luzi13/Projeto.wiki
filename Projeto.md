@@ -25,15 +25,7 @@
 |Lanna Jéssica|Analista|
 |Antonia Micaely|Frontend|
 
-              Índice
-
-1. Visão Geral do Produto..............................5
-2. Premissas...........................................5
-3. Restrições..........................................5
-4. Requisitos Funcionais...............................6
-5. Requisitos Não Funcionais...........................9
-6. Caso de Uso.........................................10
-
+       
 
 # 1. Visão Geral do Produto
 
@@ -63,40 +55,26 @@ O sistema presume que o software e o hardware serão capazes de lidar com o volu
 * ### Capacidade de Processamento
 O sistema deve ser capaz de lidar com uma quantidade limitada de transações por segundo (TPS), especialmente durante picos de movimento, como em 
 promoções ou períodos de alto fluxo (ex: Black Friday, Natal).
-
-* ### Limitações de Infraestrutura de Rede
-O sistema depende de uma rede estável para comunicação entre os diversos módulos (PDV, estoque, financeiro, etc.).
-
-* ### Capacidade de Processamento
-O sistema deve ser capaz de lidar com uma quantidade limitada de transações por segundo (TPS), especialmente durante picos de movimento, como em promoções ou períodos de alto fluxo (ex: Black Friday, Natal).
-
-* ### Segurança e Privacidade
-Acesso controlado aos dados dos clientes: Restringir quem pode acessar informações sensíveis dos clientes (como CPF, histórico de compras, etc.) para garantir a privacidade dos dados e evitar vazamentos de informações.
-
+* ### Criptografia de dados sensíveis
+Proteger senhas e informações confidenciais dos usuários.
 # 4. Requisitos Funcionais
 * ### RF. 1: Gestão de Estoque:
-Descrição:Monitoramento e atualização em tempo real das quantidades de produtos em estoque .Este caso de uso descreve como o sistema permite o monitoramento e a atualização em tempo real das quantidades de produtos em estoque, além de gerar relatórios para auxiliar na tomada de decisão.
+Descrição: Monitoramento e atualização em tempo real das quantidades de produtos em estoque. Este caso de uso descreve como o sistema permite o monitoramento e a atualização em tempo real das quantidades de produtos em estoque, além de gerar relatórios para auxiliar na tomada de decisão.
 
 Ator Principal: Operador de Estoque
 Atores Secundários: Gerente, Sistema de Fornecedores
-Pré-condições:
 
 * O operador deve estar autenticado no sistema.
-* O banco de dados de produtos deve estar previamente populado
-
-Entrada: Fluxo Principal:
+* O banco de dados de produtos deve estar previamente populado.
 
 1. O operador acessa o módulo de Gestão de Estoque.
 2. Seleciona a opção para registrar produtos recebidos.
-3. Insere as informações do produto: nome, código, quantidade recebida, data de entrada.
+3. Insere as informações do produto: nome, código, quantidade recebida e a categoria.
 4. Confirma o registro.
 5. O sistema atualiza o banco de dados com as informações fornecidas.
-6. Um relatório atualizado é gerado com os níveis de estoque, destacando produtos em excesso ou em falta.
-
 Pós-condições:
 
 * O estoque é atualizado no banco de dados.
-* Relatórios estão disponíveis para análise.
 
 * ### RF. 2:  Gestão de Clientes:
 Descrição: O objetivo é melhorar a satisfação do cliente, aumentar a retenção de clientes e, por fim, impulsionar o crescimento e a rentabilidade da empresa. Isso envolve a coleta, análise e uso de dados de clientes para fornecer um atendimento personalizado e eficaz.
