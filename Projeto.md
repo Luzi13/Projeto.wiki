@@ -75,6 +75,7 @@ Atores Secundários: Gerente, Sistema de Fornecedores
 Pós-condições:
 
 * O estoque é atualizado no banco de dados.
+
 # 5. Requisitos Não Funcionais
 O sistema funcionará somente em sistemas operacionais Windows.
 
