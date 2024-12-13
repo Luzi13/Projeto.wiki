@@ -60,8 +60,9 @@ O sistema assume que todos os produtos terão um cadastro completo com informaç
 O sistema presume que o software e o hardware serão capazes de lidar com o volume esperado de transações sem comprometer a sua performance.
 
 # 3. Restrições
-* ### Gestão de Estoque:
-Quantidade mínima e máxima de produtos: Definir limites de estoque para garantir que não haja falta ou excesso de produtos.
+* ### Capacidade de Processamento
+O sistema deve ser capaz de lidar com uma quantidade limitada de transações por segundo (TPS), especialmente durante picos de movimento, como em 
+promoções ou períodos de alto fluxo (ex: Black Friday, Natal).
 
 * ### Limitações de Infraestrutura de Rede
 O sistema depende de uma rede estável para comunicação entre os diversos módulos (PDV, estoque, financeiro, etc.).
