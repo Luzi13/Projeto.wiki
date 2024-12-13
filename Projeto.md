@@ -113,7 +113,7 @@ Entrada:Fluxo Principal:
 5. O sistema valida e armazena os dados.
 6. Uma mensagem de sucesso é exibida.
 
-### Fluxo Alternativo:
+Fluxo Alternativo:
 
 * ### A1. Dados inválidos:
 
