@@ -5,7 +5,7 @@
 ## Levantamento de Requisitos
 
 *CONTROLE DE MUDANÇA E VERSÃO*
-|Versão|Data|Mundança|Responsável|
+|Versão|Data|Mundança|
 |------|---|---------|
 |00.01|29/NOV/2024|Criação da Documentação |
 |00.02|29/NOV/2024|Registro dos Requisitos|
