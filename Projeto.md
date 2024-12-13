@@ -38,26 +38,26 @@
 # 1. Visão Geral do Produto
 
 Este documento contém a especificação de requisitos para o sistema WEB
-(Sistema de Gestão de Supermercado), sendo uma solução completa e integrada projetada para otimizar e gerenciar algumas funcionalidades de um supermercado, desde o controle de estoque até o controle de vendas. Este sistema visa melhorar a eficiência operacional, reduzir empecilhos, aumentar a satisfação do cliente e impulsionar as vendas.
+(Sistema de Gestão de Estoque), sendo uma solução integrada projetada para otimizar o gerenciamento de estoque de um supermercado. Este sistema visa melhorar o planejamento e a automação, reduzindo erros manuais e ajudando a tomar decisões baseadas em dados sobre reposição e movimentação de produtos, aumentando a eficiência no trabalho dos funcionários e impulsionando as vendas.
 
 # 1.1  Situação atual
-O cliente utiliza arquivos físicos sem controle da gestão e problemas com a organização de produtos no estoque.
+
+* O cliente utiliza arquivos físicos sem controle da gestão e problemas com a organização de produtos no estoque.
 
 # 1.2 Situação proposta
-Gerenciamento de estoque: armazenar informações detalhadas sobre cada item no estoque, incluindo descrição, preço, quantidade disponível e categoria do banco de dados.
-Gerenciamento de vendas: cadastrar, modificar e excluir compras do sistema.
+
+* Gerenciamento de estoque: armazenar informações detalhadas sobre cada item.
 
 # 2. Premissas
 * ### Produtos disponíveis no estoque:
-O sistema assume que o estoque de produtos será constantemente atualizado e que o supermercado tem uma base de dados confiável sobre a disponibilidade de produtos.
-* ### Cadastro de produtos:
-O sistema assume que todos os produtos terão um cadastro completo com informações como nome, preço, código de barras, categoria, validade (para perecíveis), e outras características importantes.
 
-* ### Processamento de pagamentos:
-O sistema presume que os métodos de pagamento (cartões, dinheiro,    transferências bancárias) serão integrados ao sistema de checkout, e que transações financeiras serão registradas de forma segura e eficiente.
+O sistema assume que o estoque de produtos será constantemente atualizado e que o supermercado tem uma base de dados confiável sobre a disponibilidade de produtos.
+
+* ### Cadastro de produtos:
+O sistema assume que todos os produtos terão um cadastro completo com informações como nome, código de barras e categoria.
 
 * ### Desempenho do sistema:
-O sistema presume que o software e o hardware serão capazes de lidar com o volume esperado de transações e usuários simultâneos sem comprometer a performance.
+O sistema presume que o software e o hardware serão capazes de lidar com o volume esperado de transações sem comprometer a sua performance.
 
 # 3. Restrições
 * ### Gestão de Estoque:
