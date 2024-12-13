@@ -188,7 +188,7 @@ A máquina servidora do banco de dados será a utilizada no Laboratório de Inte
 
 Justificativa: O servidor dedicado foi escolhido para garantir alto desempenho e confiabilidade, com capacidade para suportar o processamento de grandes volumes de transações diárias e garantir a disponibilidade contínua do sistema, sem interrupções.
 
-6. # Caso de Uso 
+# 6. Caso de Uso 
 
 
 
