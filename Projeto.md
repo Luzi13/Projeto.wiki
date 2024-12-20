@@ -15,11 +15,11 @@
 |00.04|||
 |00.05|||
 
-##  Responsavel
+##  Equipe
 
 |Nome|Função|
 |----|------|
-|Nailine Alves|Frontend|
+|Nailine Alves(Líder)|Frontend|
 |Marielle Katheen|Backend|
 |Luziele Maria|Frontend|
 |Lanna Jéssica|Documentação|
@@ -27,40 +27,41 @@
 
 # 1. Visão Geral do Produto
 
-Este documento contém a especificação de requisitos para o sistema WEB
-(Sistema de Gestão de Estoque), sendo uma solução integrada projetada para otimizar o gerenciamento de estoque de um supermercado. Este sistema visa melhorar o planejamento e a automação, reduzindo erros manuais e ajudando a tomar decisões baseadas em dados sobre reposição e movimentação de produtos, aumentando a eficiência no trabalho dos funcionários e impulsionando as vendas.
+Este documento contém a especificação de requisitos para um sistema WEB de Gerenciamento de Estoque de um supermercado, que visa melhorar a organização das mercadorias e na automação do Mercadinho Avistão, reduzindo erros manuais e ajudando a tomar decisões baseadas em dados sobre reposição e movimentação de produtos, aumentando assim, a eficiência no trabalho dos funcionários.
+
 
 # 1.1  Situação atual
 
-* O cliente utiliza arquivos físicos sem controle da gestão e problemas com a organização de produtos no estoque.
+*O cliente utiliza arquivos físicos em papéis, sem o controle de armazenamento das reposições, problemas na organização dos produtos no estoque, sem controle de vendas e compras, sem controle dos clientes e correndo alto risco de perdas, como rasgar e molhar.
 
 # 1.2 Situação proposta
 
-* Gerenciamento de estoque: armazenar informações detalhadas sobre cada item.
+*Um sistema que propõe automatizar o armazenamento e auxiliar na organização das mercadorias em estoque. 
 
-# 2. Premissas
-* ### Produtos disponíveis no estoque:
-
-O sistema assume que o estoque de produtos será constantemente atualizado e que o supermercado tem uma base de dados confiável sobre a disponibilidade de produtos.
-
+# 2. Princípio
 * ### Cadastro de produtos:
+
 O sistema assume que todos os produtos terão um cadastro completo com informações como nome, código de barras e categoria.
 
-* ### Desempenho do sistema:
-O sistema presume que o software e o hardware serão capazes de lidar com o volume esperado de transações sem comprometer a sua performance.
+* ### Listar os produtos:
+
+O sistema promete listar todos os produtos que estão disponíveis em estoque.
+
+* ### Notificação:
+
+O sistema promete notificar o usuário quando houver a necessidade de reposição.
 
 # 3. Restrições
-* ### Capacidade de Processamento
-O sistema deve ser capaz de lidar com uma quantidade limitada de transações por segundo (TPS), especialmente durante picos de movimento, como em 
-promoções ou períodos de alto fluxo (ex: Black Friday, Natal).
 * ### Criptografia de dados sensíveis
 Proteger senhas e informações confidenciais dos usuários.
-# 4. Requisitos Funcionais
-* ### RF. 1: Gestão de Estoque:
-Descrição: Monitoramento e atualização em tempo real das quantidades de produtos em estoque. Este caso de uso descreve como o sistema permite o monitoramento e a atualização em tempo real das quantidades de produtos em estoque, além de gerar relatórios para auxiliar na tomada de decisão.
 
-Ator Principal: Operador de Estoque
-Atores Secundários: Gerente, Sistema de Fornecedores
+# 4. Requisitos Funcionais
+* ### RF. 1: Cadastro de produtos:
+
+Descrição: Os produtos terão um cadastro completo, especificando o código do produto, descrição (exemplo: sabão em pó, Ypê), categoria (exemplo: limpeza), validade e preço. Este caso de uso descreve como será o cadastro das mercadorias no sistema.
+
+Ator Principal: Operador de Estoque.
+Atores Secundários: Gerente.
 
 * O operador deve estar autenticado no sistema.
 * O banco de dados de produtos deve estar previamente populado.
