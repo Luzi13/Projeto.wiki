@@ -1,19 +1,19 @@
-<img src="https://github.com/user-attachments/assets/a88b2386-5dec-48b5-be4b-d80813276bac" alt="IMG-20241128-WA0052" width="280"/>
 
+<img src="https://github.com/user-attachments/assets/58bcdbd3-3395-4b6d-afa1-8c59344e296a" alt="IMG-20241128-WA0052" width="280"/>
 
-# Sistema de gestão de Supermercado 
+# Sistema de Estoque
 ## Levantamento de Requisitos
 
 *CONTROLE DE MUDANÇA E VERSÃO*
 |Versão|Data|Mundança|
 |------|---|---------|
 |00.01|29/NOV/2024|Criação da Documentação |
-|00.02|29/NOV/2024|Registro dos Requisitos|
-|00.02|29/NOV/2024|Registro dos Requisitos|
-|00.02|29/NOV/2024|Registro dos Requisitos|
-|00.03|29/NOV/2024|Revisão dos Requisitos com Cliente|
-|00.04|29/NOV/2024|Inclusão do Protótipos de Interface|
-|00.05|29/NOV/2024|Versão revisada|
+|00.02|||
+|00.02|||
+|00.02|||
+|00.03|||
+|00.04|||
+|00.05|||
 
 ##  Responsavel
 
@@ -22,10 +22,8 @@
 |Nailine Alves|Frontend|
 |Marielle Katheen|Backend|
 |Luziele Maria|Frontend|
-|Lanna Jéssica|Analista|
+|Lanna Jéssica|Documentação|
 |Antonia Micaely|Frontend|
-
-       
 
 # 1. Visão Geral do Produto
 
