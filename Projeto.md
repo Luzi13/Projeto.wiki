@@ -92,24 +92,10 @@ Justificativa: A escolha do Windows como plataforma de execução se deve à alt
 
 (a linguagem discutiremos depois!)
 
+# 6. Casos de Uso
 
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+![projeto warlles drawio](https://github.com/user-attachments/assets/bfe61610-6ae2-4ba7-b03f-adb174fda6be)
 
