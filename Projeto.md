@@ -95,7 +95,9 @@ Justificativa: A escolha do Windows como plataforma de execução se deve à alt
 # 6. Casos de Uso
 
 
+<img src="https://github.com/user-attachments/assets/40c9cc42-46a4-41f4-ad38-13524d3d8f69" height="600" />
 
 
+## Diagrama de Classe
 ![projeto warlles drawio](https://github.com/user-attachments/assets/bfe61610-6ae2-4ba7-b03f-adb174fda6be)
 
